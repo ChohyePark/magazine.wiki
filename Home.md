@@ -68,8 +68,8 @@ const BannerItem = styled.div`
 💡스타일 컴포넌트 오류 해결<br/>
 <img width="1246" alt="스크린샷 2023-09-29 오후 10 07 07" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/6a24e1b8-b2f4-4a31-bd48-ebaa660cffdd"> <br/>
 
-스타일 컴포넌트를 사용하다가 이런 오류를 만났다. (오류 보다는 경고메세지..) props를 dom에서 인식하지 않게 스타일 컴포넌트에서만 사용할 수 있도록 <br/>
-transient props로 넘겨주라는 메세지였다. 적혀있는대로 $ 접두사를 사용하여 해결했다.
+스타일 컴포넌트를 사용하다가 이런 오류를 만났다. (오류 보다는 경고메세지..) props를 dom에서 인식하지 않게 <br/>
+스타일 컴포넌트에서만 사용할 수 있도록 transient props로 넘겨주라는 메세지였다. 적혀있는대로 $ 접두사를 사용하여 해결했다.
 
 
 ****
