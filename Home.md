@@ -106,8 +106,51 @@ useSelector를 통해 등록한 state(사용자 정보)를 가져온다. <br/>
 
 
 
-리덕스는 처음에 학습해야할 것들이 있어서 진입장벽이 조금 있지만 </br>
+리덕스는 처음에 학습해야할 것들이 있어서 진입장벽이 조금 있지만 <br/>
 큰 규모의 프로젝트에서 state 관리 할때는 거의 필수 인것 같다.
+
+##  🔍 반응형 검색 페이지  
+
+게시판 검색 기능은 이미 구현했지만 내가 리팩토링 하면서 구현하고 싶었던 검색 기능은 <br/>
+게시판과 독립된 서치 페이지가 따로 있고, 서치페이지에서 단어를 검색 하면 해당 단어가 검색 된 게시판 리스트로
+이동하는 기능을 구현하고 싶었다. <br/>
+
+먼저 완성본 
+
+
+<img width="200" src = "https://github.com/ChohyePark/magazine/assets/122193843/ec28574b-3f66-4540-b6ea-f79be1212730">
+<br/>
+
+
+생각해보자 💭
+1. 페이지 이동을 해야한다. <br/>
+2. 이동 할 때 입력한 검색어도 알려줘야 한다. <br/>
+=> 링크 이동을 하면서 state도 함께 가져갈 수 있는 useNavigate를 활용해보자! <br/>
+그리고 게시판 페이지에서는 (조건) 만약 state가 있는 경우라면 해당 단어가 검색된 글들을 필터해서 보여주자! <br/>
+
+Search.js
+
+```
+  const onClickSearchPostsHandler = () => {
+    Navigate("/posts", { state: searchWord });
+  };
+``` 
+
+PostList.js 
+
+```
+    if (state) {
+      const item = posts
+        .filter(() => search.category == "ALL")
+        .filter((post) => post.title.includes(state.word) || post.contents.includes(state.word));
+      setPagingPost(item);
+      return;
+    }
+```
+
+
+
+
 
 
 
