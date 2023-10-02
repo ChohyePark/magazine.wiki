@@ -150,6 +150,43 @@ PostList.js
 
 ```
 
+##  🔌 커스텀 Hooks
+
+컴포넌트를 만들다 보니, 반복되는 로직이 보였다. 바로 input을 관리하는 코드인데 <br/>
+코드를 재사용 할 수 있게 커스텀 Hooks로 만들어 보기로 했다. 커스텀 Hooks 를 만들 때에는 보통 use 라는 키워드로 <br/>
+파일을 만들고 그 안에 함수를 작성한다고 한다. 나는 src 폴더 - hooks 폴더 - useInput 이라는 파일을 만들었다 <br/>
+
+input을 관리할 때 필요한 것이 state , state 변경 함수, state 리셋 함수이다. <br/>
+위 세 개를 함께 구현해서 하나의 훅을 호출하는 것 만으로도 세 개를 모두 사용할 수 있도록 만들었다 <br>
+
+```
+export default function (initialValue) {
+  const [inputValue, setInputValue] = useState(initialValue);
+
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setInputValue((prev) => ({ ...prev, [name]: value }));
+  };
+
+  const submitEvent = (inputname) => {
+    setInputValue({ [inputname]: "" });
+  };
+
+  return [inputValue, handleChange, submitEvent];
+}
+
+```
+
+## 마무리
+
+리액트를 공부할수록 이 프로젝트가 마음에 걸렸다 그리고 솔직히 코드를 다시 보기가 겁이 났다. <br/>
+내가 찾는 코드가 어디 있는지도 모르겠고, 이 함수는 무슨 기능을 했더라..? (리팩토링 하면서 함수 이름도 onClick 수행 이벤트 Handler ~ 형식으로 다 고쳤다.) <br/>
+그럼에도 불구하고 리팩토링을 해야겠다고 마음 먹은건, 코드를 전부 뜯어고치면서 과거의 내가 얼마나 잘못된 방향으로 코드를 짰는지 확실히 알아두고 싶었고 <br/>
+어떻게 개선해나갈 것인지 공부하고 싶었다. 그리고 스타일 컴포넌트, 리덕스를 적용해 보고 과거에 내가 했던 방식과 어떤 것이 다른건지 <br/>
+각각의 장단점이 무엇인지 정리하고 싶었다. 리팩토링하면서 내가 목표했던 것들은 어느 정도 다 이룬 것 같다! 🥹  
+
+
+
 
 
 
