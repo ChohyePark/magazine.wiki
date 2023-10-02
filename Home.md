@@ -94,7 +94,6 @@ store.js에 state와 액션을 만드는 함수를 등록한뒤 <br/>
 
 
 axios를 통해 사용자 정보를 받아오고, dispatch로 액션을 발생 시켜서 state (사용자 정보) 를 수정한다 <br/>
-여기서 헷갈리지 말것! dispatch는 액션을 발생시키기만 할 뿐 state를 변경하는 함수는 reducer다.<br/>
 
 <img width="500" alt="스크린샷 2023-10-01 오전 1 06 23" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/bee3b11f-0bca-4b64-91cd-5ecc74ab0edd">
 
