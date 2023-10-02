@@ -87,7 +87,7 @@ const BannerItem = styled.div`
 
 그래서 컴포넌트간 state 공유가 편한 Redux를 학습해서 사용하기로 했다. <br/>
 
-store.js에 state와 액션을 만드는 함수를 등록한뒤 <br/>
+store 폴더를 만들어서 store.js 파일을 만든 다음 state와 액션을 만드는 함수를 등록했다 <br/>
 
 
 <img width="500" alt="스크린샷 2023-10-01 오전 12 58 26" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/7df0339f-5df0-4443-9a3b-28a62aa42d79"><br/>
