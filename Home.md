@@ -90,19 +90,18 @@ const BannerItem = styled.div`
 store.js에 state와 액션을 만드는 함수를 등록한뒤 <br/>
 
 
-<img width="500" alt="스크린샷 2023-10-01 오전 12 58 26" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/7df0339f-5df0-4443-9a3b-28a62aa42d79">
+<img width="500" alt="스크린샷 2023-10-01 오전 12 58 26" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/7df0339f-5df0-4443-9a3b-28a62aa42d79"><br/>
 
 
 axios를 통해 사용자 정보를 받아오고, dispatch로 액션을 발생 시켜서 state (사용자 정보) 를 수정한다 <br/>
 
-<img width="500" alt="스크린샷 2023-10-01 오전 1 06 23" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/bee3b11f-0bca-4b64-91cd-5ecc74ab0edd">
+<img width="500" alt="스크린샷 2023-10-01 오전 1 06 23" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/bee3b11f-0bca-4b64-91cd-5ecc74ab0edd"><br/>
 
 
 useSelector를 통해 등록한 state(사용자 정보)를 가져온다. <br/>
 
 <img width="500" alt="스크린샷 2023-10-01 오전 1 15 58" src="https://github.com/ChohyePark/macaroonProject/assets/122193843/617be0f4-7354-43f2-b3fb-b31266afcef8">
-</br>
-
+<br/>
 
 
 리덕스는 처음에 학습해야할 것들이 있어서 진입장벽이 조금 있지만 큰 규모의 프로젝트에서 state 관리 할때는 필수 인것 같다.
